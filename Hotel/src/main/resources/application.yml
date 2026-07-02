@@ -1,0 +1,25 @@
+server:
+  port: 8082
+
+spring:
+  datasource:                       # Maps to spring.datasource.*
+    url: jdbc:postgresql://localhost:5432/micro_hotel
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+
+  application:
+    name: HOSPITAL-SERVICE
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8080/eureka/
